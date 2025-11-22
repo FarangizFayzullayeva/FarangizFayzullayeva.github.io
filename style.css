@@ -1,0 +1,38 @@
+*{
+   font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: black;
+    color: white;
+    margin-top: 2%
+}
+.cardcontainer{
+    margin: 0 100px 0px 100px;
+}
+#card1{
+    float: left;
+    margin-right: 2%;
+    margin-left: 18%;
+  
+}
+/* #card2{
+    float: right;
+} */
+h3{
+    text-align: center;
+    margin-top: 7%;
+}
+ul{
+   margin: 0 100px 0px 100px; 
+}
+ol{
+    margin: 0 100px 0px 100px;
+  
+}
+
+
+h1{
+    color: #a46ea4;
+    text-align: center;
+     text-shadow: 1px -2px 16px white;
+}
